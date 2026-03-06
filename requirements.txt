@@ -1,0 +1,28 @@
+# Telegram Bot Framework
+aiogram==3.26.0
+
+# OpenRouter API client
+openai==2.24.0
+
+# Vector Database for RAG
+chromadb==1.5.2
+
+# Text Processing
+langchain==1.2.10
+langchain-community==0.4.1
+langchain-openai==1.1.10
+
+# Text Embeddings
+sentence-transformers==5.2.3
+
+# Environment Variables
+python-dotenv==1.2.2
+
+# Async HTTP Client
+aiohttp==3.13.3
+
+# Logging
+loguru==0.7.3
+
+# Text Processing
+tiktoken==0.12.0
